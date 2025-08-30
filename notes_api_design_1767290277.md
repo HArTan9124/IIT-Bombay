@@ -1,5 +1,5 @@
 # Study Notes: api_design
-Date: 2025-08-28
+Date: 2025-08-30
 
 ## Key Points
 - Understanding api_design
