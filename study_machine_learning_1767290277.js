@@ -1,5 +1,5 @@
 // Study: machine_learning
-// Date: 2025-08-30
+// Date: 2025-09-03
 
 const machine_learningStudy = (data) => {
     return data.map(item => item * 2);
