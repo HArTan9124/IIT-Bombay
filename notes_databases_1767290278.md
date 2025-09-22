@@ -1,5 +1,5 @@
 # Study Notes: databases
-Date: 2025-09-18
+Date: 2025-09-22
 
 ## Key Points
 - Understanding databases
