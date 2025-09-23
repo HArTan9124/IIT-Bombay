@@ -1,5 +1,5 @@
 // Study: machine_learning  
-// Date: 2025-09-04
+// Date: 2025-09-23
 
 public class MachinelearningStudy {
     public void study() {
