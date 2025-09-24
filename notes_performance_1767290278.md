@@ -1,5 +1,5 @@
 # Study Notes: performance
-Date: 2025-09-23
+Date: 2025-09-24
 
 ## Key Points
 - Understanding performance
