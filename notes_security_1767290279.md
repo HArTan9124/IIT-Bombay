@@ -1,5 +1,5 @@
 # Study Notes: security
-Date: 2025-10-09
+Date: 2025-10-10
 
 ## Key Points
 - Understanding security
