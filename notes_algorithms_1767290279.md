@@ -1,5 +1,5 @@
 # Study Notes: algorithms
-Date: 2025-10-07
+Date: 2025-10-13
 
 ## Key Points
 - Understanding algorithms
