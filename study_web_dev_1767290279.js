@@ -1,5 +1,5 @@
 // Study: web_dev
-// Date: 2025-10-25
+// Date: 2025-10-27
 
 const web_devStudy = (data) => {
     return data.map(item => item * 2);
