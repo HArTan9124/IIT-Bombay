@@ -1,5 +1,5 @@
 # Study Notes: web_dev
-Date: 2025-10-16
+Date: 2025-10-28
 
 ## Key Points
 - Understanding web_dev
