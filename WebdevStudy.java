@@ -1,5 +1,5 @@
 // Study: web_dev  
-// Date: 2025-10-29
+// Date: 2025-11-04
 
 public class WebdevStudy {
     public void study() {
